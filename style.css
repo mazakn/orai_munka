@@ -1,0 +1,33 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    text-align:center;
+    margin-top:50px;
+}
+
+.container{
+    border:10px solid #ccc;
+    padding:200px;
+    width:300px;
+    margin:auto;
+    border-radius:10px;
+}
+
+input, select, button{
+    margin:10px;
+    padding:8px;
+    width:70%;
+}
+
+#result{
+    margin:20px;
+    font-weight:bold;
+    background-color: aquamarine;
+    border-radius: 1px;
+   
+    
+}
+
+button {
+    background-color: blue;
+    color:white;
+}
